@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>32nd Monthsary Bubba</title>
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Dancing Script', cursive;
+            text-align: center;
+            padding: 50px;
+            background-color: #add8e6; /* Soft blue background */
+            color: #333;
+        }
+        h1 {
+            font-size: 3em;
+            margin-bottom: 20px;
+            font-weight: 700;
+        }
+        #letter {
+            display: none;
+            font-size: 1.5em;
+            margin-top: 30px;
+            padding: 20px;
+            background-color: #fff;
+            border-radius: 10px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+            opacity: 0;
+            transition: opacity 1s ease-in;
+            text-align: left;
+            margin-left: auto;
+            margin-right: auto;
+            line-height: 1.6;
+        }
+        #letter.show {
+            opacity: 1;
+        }
+        button {
+            padding: 10px 20px;
+            font-size: 1.2em;
+            background-color: #ff69b4;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            margin: 10px;
+            font-family: 'Dancing Script', cursive;
+        }
+        button:hover {
+            background-color: #ff1493;
+        }
+        input {
+            padding: 10px;
+            font-size: 1em;
+            width: 300px;
+            margin-top: 20px;
+            border-radius: 5px;
+            border: 1px solid #ccc;
+            font-family: 'Dancing Script', cursive;
+        }
+        #personalMessage {
+            margin-top: 20px;
+            font-size: 1.1em;
+        }
+    </style>
+</head>
+<body>
+    <h1>32nd Monthsary Bubba</h1>
+    <button onclick="unveilLetter()">Click to Unveil the Letter</button>
+    <div id="letter">
+        <p>My Love,</p>
+        <p>Happy 32nd monthsary, my baby! ❤️</p>
+        <p>It feels so crazy to think that we’ve been together for 32 months already. Time really flies when you’re with the person who makes your heart feel at home. Every day with you has been a blessing — full of laughter, lessons, little moments, and a love that keeps growing stronger.</p>
+        <p>I just want you to know how grateful I am for you. Thank you for being patient with me, for staying even when things get hard, and for loving me through my flaws and imperfections. You’ve shown me what real love means — not just through words, but through the way you care, understand, and stay no matter the distance or challenges.</p>
+        <p>Even though we’ve faced ups and downs, I wouldn’t trade any of it because every moment has brought us closer and made our bond deeper. You’re my comfort, my peace, and my biggest reason to keep pushing forward. I’m so proud of how far we’ve come, and I’m even more excited for everything that’s still ahead of us.</p>
+        <p>No matter where life takes us, please know that my heart will always belong to you. You’ve made such a special place in my life that no one could ever replace.</p>
+        <p>Happy 32 months,</p>
+    </div>
+    <div id="personalMessage">
+        <p>Add your personal message below:</p>
+        <input type="text" id="userMessage" placeholder="e.g., I love you too, forever!">
+    </div>
+
+    <script>
+        function unveilLetter() {
+            const letter = document.getElementById('letter');
+            letter.style.display = 'block';
+            setTimeout(() => letter.classList.add('show'), 100);
+        }
+    </script>
+</body>
+</html>
